@@ -1,0 +1,13 @@
+# Metadata for this practice task (format loosely inspired by Terminal-Bench).
+id: csv-invoice-fix
+category: defect-resolution
+language: python
+instruction_file: instruction.md
+source_artifact: stack trace + reproduction file (a crash on a real-looking CSV export)
+agent_timeout_sec: 900
+test_timeout_sec: 120
+verifier:
+  type: hidden-tests
+  command: bash tests/run-tests.sh
+  app_dir_env: APP_DIR
+solution: solution/solve.sh
