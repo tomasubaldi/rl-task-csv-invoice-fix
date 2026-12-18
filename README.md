@@ -4,8 +4,7 @@ A small **practice task** that shows how I think about authoring a task for a co
 a defect that starts from a stack trace, a reference solution, and a verifier that is
 hard to game.
 
-> **Honest scope.** This is a learning project, drafted with AI assistance (Claude) and reviewed
-> by me. It is *not* work done for a lab or vendor, it is not a port of a real SWE-bench or
+> **Honest scope.** This is a learning project. It is *not* work done for a lab or vendor, it is not a port of a real SWE-bench or
 > Terminal-Bench task, and its difficulty has **not** been calibrated against any frontier model.
 > The layout is loosely inspired by Terminal-Bench but is not claimed to be compatible with it.
 
